@@ -1,0 +1,1 @@
+# Quiz_AIAEM_KB5_Deret_Geometri_Tak_Hingga_Rev
